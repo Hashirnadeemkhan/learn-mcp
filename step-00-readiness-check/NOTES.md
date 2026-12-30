@@ -19,7 +19,7 @@ The self-tests did not pass on Windows: work-checker passed 35 of 38, and practi
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Not yet: commit, tag and push still to do | Nothing yet |
+| 1. Git and GitHub | Yes, after fixing a push refused for the wrong GitHub account | Nothing, took the test directly |
 | 2. The terminal | Yes | Nothing, took the test directly |
 | 3. Reading TypeScript | Yes, with a hint on `await` | Nothing, took the test directly |
 | 4. HTTP, JSON and APIs | Yes | Nothing, took the test directly |

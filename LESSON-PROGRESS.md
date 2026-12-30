@@ -1,8 +1,27 @@
 # Lesson progress
 
-- Step: 00 (readiness check)
-- Done: setup, checks 2 to 7, NOTES.md written (except Reflection). git push denied in .claude/settings.local.json (stays local).
-- Skill self-tests on Windows fail (bootcamp bug).
-- Next: Step 01 (hello world). Before it: confirm the step-00 commit and tag step-00-done are on the fork.
+- Step: 01 (hello world), wrapping up
+- Done: Step 00 finished (commit 5c82847, tag step-00-done on the fork).
+- Cloudflare account: made.
+- Done: client sends request, server sends response (tool name + arguments explained by teacher).
+- Instruction 1: plan shown (no code yet).
+- Decided: wrong timezone returns an error that shows the right format (do in instruction 3).
+- Done: instruction 2, scaffold in step-01-hello-world, typecheck passes (no tools yet, not run yet).
+- Decided: name required, any-language letters via regex, max 100 characters, first letter capitalised.
+- Done: instruction 3, greet and get_time in src/index.ts, typecheck passes.
+- Done: instruction 4, learner predicted the error and tried the Inspector (cf dev needs System32 on PATH here).
+- Done: learner said a shared server could mix users' data (after one hint; check again).
+- Done: instruction 5, test passes (20 concurrent calls). It ALSO passes with a temporarily shared McpServer, so it does not catch that; code restored.
+- Done: shared module variable can mix users (learner saw it after the answer; check again). cf auth login done, build OK.
+- Done: instruction 6, live at https://learn-mcp-step-01.khashir657.workers.dev/mcp (tools checked).
+- Done: instruction 7 Claude half, claude.png saved (Free plan: one custom connector).
+- ChatGPT skipped by learner (pending): origin fixed; logs show server/discover and tools/list return 200, form still rejects. Untested idea: the name regex in the schema.
+- To check later: allowedOriginHostnames is "*" (narrow before private data).
+- Done: instruction 8, NOTES.md written (learner still to write Reflection).
+- Done: teacher talk (message path after hints; server keeps nothing between calls).
+- Done: Reflection in NOTES.md (learner's words, grammar fixed). Revisit: host vs client vs server memory.
+- Next: learner commits and pushes in GitHub Desktop; decide on ChatGPT before tag step-01-done.
+- To commit: this file and step-00-readiness-check/NOTES.md (small updates).
+- Skill self-tests on Windows fail (bootcamp bug). git push denied in .claude/settings.local.json (stays local).
 - Note: learner uses the VS Code extension, not Claude Desktop. GitHub Desktop is installed. Teach in Roman Urdu, keep it brisk.
-- To check again: int vs positive; without await, res.status is undefined.
+- To check again: int vs positive; without await, res.status is undefined; what a tool call request and reply carry.
