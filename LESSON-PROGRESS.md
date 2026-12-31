@@ -1,6 +1,6 @@
 # Lesson progress
 
-- Step: 01 (hello world), wrapping up
+- Step: 03 next (step 02 wrapping up; ChatGPT test undone)
 - Done: Step 00 finished (commit 5c82847, tag step-00-done on the fork).
 - Cloudflare account: made.
 - Done: client sends request, server sends response (tool name + arguments explained by teacher).
@@ -8,10 +8,10 @@
 - Decided: wrong timezone returns an error that shows the right format (do in instruction 3).
 - Done: instruction 2, scaffold in step-01-hello-world, typecheck passes (no tools yet, not run yet).
 - Decided: name required, any-language letters via regex, max 100 characters, first letter capitalised.
-- Done: instruction 3, greet and get_time in src/index.ts, typecheck passes.
+- Done: instructions 3 and 4 (4 notes tools, KV NOTES, description max 500, structured output, annotations), tests pass, not deployed.
 - Done: instruction 4, learner predicted the error and tried the Inspector (cf dev needs System32 on PATH here).
 - Done: learner said a shared server could mix users' data (after one hint; check again).
-- Done: instruction 5, test passes (20 concurrent calls). It ALSO passes with a temporarily shared McpServer, so it does not catch that; code restored.
+- Done: instructions 5 (errors, learner: find by name and description) and 6 (bad-tool.ts, TOOL-COMPARISON.md), tests pass.
 - Done: shared module variable can mix users (learner saw it after the answer; check again). cf auth login done, build OK.
 - Done: instruction 6, live at https://learn-mcp-step-01.khashir657.workers.dev/mcp (tools checked).
 - Done: instruction 7 Claude half, claude.png saved (Free plan: one custom connector).
@@ -20,8 +20,23 @@
 - Done: instruction 8, NOTES.md written (learner still to write Reflection).
 - Done: teacher talk (message path after hints; server keeps nothing between calls).
 - Done: Reflection in NOTES.md (learner's words, grammar fixed). Revisit: host vs client vs server memory.
-- Next: learner commits and pushes in GitHub Desktop; decide on ChatGPT before tag step-01-done.
-- To commit: this file and step-00-readiness-check/NOTES.md (small updates).
+- Done: commit 2f0ba0e pushed; tag step-01-done created locally (learner must push it). ChatGPT left undone.
+- Step 01 tag is on the fork.
+- Done: Step 02 opening question (bad name or description makes Claude pick wrong).
+- Done: instruction 1, step 01 copied to step-02-tool-design, typecheck and test pass.
+- Done: instruction 2 (learner: clear input schema stops model confusion).
+- Decided: create_note has customer (required), description (required), location (optional).
+- Done: instructions 3 and 4 (4 notes tools, KV NOTES, description max 500, structured output, annotations), tests pass, not deployed.
+- Done: instructions 5 (errors, learner: find by name and description) and 6 (bad-tool.ts, TOOL-COMPARISON.md), tests pass.
+- Done: instruction 7 deploy, live at https://learn-mcp-step-02.khashir657.workers.dev/mcp (tools checked).
+- Done: 5 selection prompts in Claude all correct, claude.png saved.
+- Done: learner saw Claude answered from chat context, not server memory (after one hint).
+- Done: NOTES.md written (no Reflection yet). ChatGPT left undone by choice.
+- Done: teacher talk (new chat lists first; why delete is destructive and create is not, strong).
+- Done: Reflection in NOTES.md (learner words, grammar fixed).
+- Next: learner commits and pushes, tags step-02-done; then Step 03 in a new session.
+- Check again: chat context vs KV vs Worker memory; why KV (data) is not deploy (code); ask in step 03.
+- To commit: this file (bookmark only).
 - Skill self-tests on Windows fail (bootcamp bug). git push denied in .claude/settings.local.json (stays local).
 - Note: learner uses the VS Code extension, not Claude Desktop. GitHub Desktop is installed. Teach in Roman Urdu, keep it brisk.
 - To check again: int vs positive; without await, res.status is undefined; what a tool call request and reply carry.
